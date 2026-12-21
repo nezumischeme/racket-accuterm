@@ -120,10 +120,3 @@
                     #:locked [locked com-omit])
   (com-invoke server "WriteItem" file record data attribute value subvalue locked))
 
-(module+ test
-  ;; Any code in this `test` submodule runs when this file is run using DrRacket
-  ;; or with `raco test`. The code here does not run when this file is
-  ;; required by another module.
-
-  (check-equal? (+ 2 2) 4))
-
